@@ -242,6 +242,7 @@ com\.thundersoft\..*
 net.oneplus.*
 oplus.*
 vendor.oplus.*
+com\.color\.inner\..*
 com.oneplus.*
 vendor.oneplus.*
 
